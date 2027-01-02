@@ -260,11 +260,11 @@
     hba1c:{"%":v=>v/10.929+2.15}, TG:{"mg/dL":v=>v*88.57}, HDL_C:{"mg/dL":v=>v*38.67}, Creatinine:{"mg/dL":v=>v/88.4},
   };
   const DEMOS = [
-    {"SBP":132,"hba1c":36,"TG":1.6,"HDL_C":1.44,"Creatinine":65,"ALT":21,"Waist":85,"Hip":100},
-    {"SBP":141,"hba1c":37,"TG":1.95,"HDL_C":1.14,"Creatinine":86,"ALT":27,"Waist":98,"Hip":100},
-    {"SBP":145,"hba1c":62,"TG":2.48,"HDL_C":1.09,"Creatinine":72,"ALT":34,"Waist":98,"Hip":100},
-    {"SBP":165,"hba1c":37,"TG":1.81,"HDL_C":1.46,"Creatinine":68,"ALT":25,"Waist":90,"Hip":100},
-    {"SBP":146,"hba1c":38,"TG":3.64,"HDL_C":1.08,"Creatinine":75,"ALT":46,"Waist":97,"Hip":100},
+    {"SBP":123,"hba1c":50,"TG":1.97,"HDL_C":1.24,"Creatinine":77,"ALT":33,"Waist":89,"Hip":100},
+    {"SBP":131,"hba1c":42,"TG":2.54,"HDL_C":1.48,"Creatinine":86,"ALT":45,"Waist":86,"Hip":100},
+    {"SBP":134,"hba1c":52,"TG":1.5,"HDL_C":1.19,"Creatinine":86,"ALT":28,"Waist":83,"Hip":100},
+    {"SBP":145,"hba1c":47,"TG":1.69,"HDL_C":1.49,"Creatinine":92,"ALT":27,"Waist":84,"Hip":100},
+    {"SBP":152,"hba1c":34,"TG":2.05,"HDL_C":0.97,"Creatinine":63,"ALT":36,"Waist":92,"Hip":100},
   ];
 
   // ═══════════ State ═══════════
